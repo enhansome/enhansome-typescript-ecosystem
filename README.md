@@ -8,8 +8,8 @@
 
 ## Handbooks
 
-* [TypeScript wiki](https://github.com/Microsoft/TypeScript/wiki) ⭐ 111,870 | 🐛 5,280 | 🌐 Go | 📅 2026-11-22 - The official wiki for TypeScript lang
-* [typescript-book](https://github.com/basarat/typescript-book/) ⭐ 21,579 | 🐛 149 | 🌐 TypeScript | 📅 2024-06-29 - 📚 The definitive guide to TypeScript and possibly the best TypeScript book 📖
+* [TypeScript wiki](https://github.com/Microsoft/TypeScript/wiki) ⭐ 111,871 | 🐛 5,285 | 🌐 Go | 📅 2026-11-23 - The official wiki for TypeScript lang
+* [typescript-book](https://github.com/basarat/typescript-book/) ⭐ 21,578 | 🐛 149 | 🌐 TypeScript | 📅 2024-06-29 - 📚 The definitive guide to TypeScript and possibly the best TypeScript book 📖
 * [The Concise TypeScript Book](https://github.com/gibbok/typescript-book) ⭐ 10,370 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-18 - A free and open-source TypeScript book covering fundamentals through advanced concepts.
 * [TypeScript-Handbook](https://github.com/microsoft/TypeScript-Handbook) ⚠️ Archived - The TypeScript Handbook is a comprehensive guide to the TypeScript language
 * [ts-transformer-handbook](https://github.com/madou/ts-transformer-handbook) ⭐ 1,020 | 🐛 16 | 🌐 TypeScript | 📅 2025-02-14 - 📘 A handbook on how to create transformers for Typescript with real code examples
@@ -75,7 +75,7 @@ and more.
 ## Language service plugins
 
 Language service plugins enable rich developer experience warnings, errors, and even intellisense in your IDE.
-Read [how to write your own langauge service plugin here](https://github.com/Microsoft/TypeScript/wiki/Writing-a-Language-Service-Plugin) ⭐ 111,870 | 🐛 5,280 | 🌐 Go | 📅 2026-11-22.
+Read [how to write your own langauge service plugin here](https://github.com/Microsoft/TypeScript/wiki/Writing-a-Language-Service-Plugin) ⭐ 111,871 | 🐛 5,285 | 🌐 Go | 📅 2026-11-23.
 
 * [typescript-styled-plugin](https://github.com/Microsoft/typescript-styled-plugin) ⚠️ Archived - TypeScript server plugin that adds intellisense to styled component css strings
 * [ts-graphql-plugin](https://github.com/Quramy/ts-graphql-plugin) ⭐ 757 | 🐛 31 | 🌐 TypeScript | 📅 2026-11-20 - TypeScript Language Service Plugin for GraphQL developers
@@ -86,10 +86,10 @@ Read [how to write your own langauge service plugin here](https://github.com/Mic
 
 ## Tools
 
-* [ts-morph](https://github.com/dsherret/ts-morph) ⭐ 6,233 | 🐛 288 | 🌐 TypeScript | 📅 2026-11-21 -  TypeScript Compiler API wrapper for static analysis and programmatic code changes
-* [fallow](https://github.com/fallow-rs/fallow) ⭐ 5,392 | 🐛 21 | 🌐 Rust | 📅 2026-11-22 - Finds dead code, duplication, circular dependencies, and complexity hotspots in TypeScript codebases
+* [ts-morph](https://github.com/dsherret/ts-morph) ⭐ 6,232 | 🐛 286 | 🌐 TypeScript | 📅 2026-11-22 -  TypeScript Compiler API wrapper for static analysis and programmatic code changes
+* [fallow](https://github.com/fallow-rs/fallow) ⭐ 5,396 | 🐛 34 | 🌐 Rust | 📅 2026-11-23 - Finds dead code, duplication, circular dependencies, and complexity hotspots in TypeScript codebases
 * [typescript-json-schema](https://github.com/YousefED/typescript-json-schema) ⭐ 3,268 | 🐛 192 | 🌐 TypeScript | 📅 2026-07-14 - Generate json-schema from your TypeScript sources
-* [ts-json-schema-generator](https://github.com/vega/ts-json-schema-generator) ⭐ 1,723 | 🐛 133 | 🌐 TypeScript | 📅 2026-11-20 - Generate JSON schema from your TypeScript sources
+* [ts-json-schema-generator](https://github.com/vega/ts-json-schema-generator) ⭐ 1,722 | 🐛 136 | 🌐 TypeScript | 📅 2026-11-20 - Generate JSON schema from your TypeScript sources
 * [ttypescript](https://github.com/cevek/ttypescript) ⭐ 1,533 | 🐛 23 | 🌐 TypeScript | 📅 2023-06-23 - Over TypeScript tool to use custom transformers in the tsconfig.json
 * [ts-query](https://github.com/phenomnomnominal/tsquery) ⭐ 1,059 | 🐛 14 | 🌐 TypeScript | 📅 2026-04-06 - TypeScript AST query library
 * [ts-creator](https://github.com/HearTao/ts-creator) ⭐ 392 | 🐛 22 | 🌐 TypeScript | 📅 2023-03-06 - A code generator to generate TypeScript code generator from TypeScript code
@@ -97,4 +97,4 @@ Read [how to write your own langauge service plugin here](https://github.com/Mic
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-22._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-23._
