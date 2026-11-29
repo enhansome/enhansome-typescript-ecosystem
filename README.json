@@ -16,10 +16,10 @@
             "language": "Go",
             "license": "Apache-2.0",
             "last_commit": "2026-11-28T15:14:01Z",
-            "open_issues": 5320,
+            "open_issues": 5326,
             "owner": "microsoft",
             "repo": "TypeScript",
-            "stars": 111934,
+            "stars": 111944,
             "topics": [
               "javascript",
               "language",
@@ -45,7 +45,7 @@
             "open_issues": 149,
             "owner": "basarat",
             "repo": "typescript-book",
-            "stars": 21572,
+            "stars": 21574,
             "topics": [
               "free",
               "open-source",
@@ -72,7 +72,7 @@
             "open_issues": 1,
             "owner": "gibbok",
             "repo": "typescript-book",
-            "stars": 10371,
+            "stars": 10372,
             "topics": [
               "book",
               "free",
@@ -955,7 +955,7 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-22T21:36:15Z",
-            "open_issues": 288,
+            "open_issues": 289,
             "owner": "dsherret",
             "repo": "ts-morph",
             "stars": 6237,
@@ -981,11 +981,11 @@
             "id": 1184090452,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-28T17:11:29Z",
-            "open_issues": 47,
+            "last_commit": "2026-11-29T16:25:00Z",
+            "open_issues": 41,
             "owner": "fallow-rs",
             "repo": "fallow",
-            "stars": 5421,
+            "stars": 5429,
             "topics": [
               "architecture",
               "circular-dependencies",
@@ -1046,7 +1046,7 @@
             "open_issues": 137,
             "owner": "vega",
             "repo": "ts-json-schema-generator",
-            "stars": 1723,
+            "stars": 1724,
             "topics": [
               "compiler",
               "generator",
@@ -1161,7 +1161,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:12:39.313Z",
+    "last_updated": "2026-11-29T17:12:14.654Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 A list of awesome TypeScript transformers, plugins, handbooks, etc",
