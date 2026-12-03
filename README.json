@@ -15,11 +15,11 @@
             "id": 20929025,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-02T00:15:35Z",
-            "open_issues": 5292,
+            "last_commit": "2026-12-03T05:02:37Z",
+            "open_issues": 5291,
             "owner": "microsoft",
             "repo": "TypeScript",
-            "stars": 111970,
+            "stars": 111980,
             "topics": [
               "javascript",
               "language",
@@ -45,7 +45,7 @@
             "open_issues": 149,
             "owner": "basarat",
             "repo": "typescript-book",
-            "stars": 21577,
+            "stars": 21579,
             "topics": [
               "free",
               "open-source",
@@ -68,8 +68,8 @@
             "id": 532590625,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T05:11:28Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-02T06:51:28Z",
+            "open_issues": 1,
             "owner": "gibbok",
             "repo": "typescript-book",
             "stars": 10373,
@@ -132,7 +132,7 @@
             "open_issues": 16,
             "owner": "itsdouges",
             "repo": "typescript-transformer-handbook",
-            "stars": 1020,
+            "stars": 1019,
             "topics": [
               "handbook",
               "transformer",
@@ -213,7 +213,7 @@
                 "id": 134467449,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T23:41:55Z",
+                "last_commit": "2026-12-02T17:18:25Z",
                 "open_issues": 1,
                 "owner": "AviVahl",
                 "repo": "ts-tools",
@@ -442,7 +442,7 @@
                 "id": 95949739,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-30T22:12:58Z",
+                "last_commit": "2026-12-02T22:36:25Z",
                 "open_issues": 25,
                 "owner": "ts-plugin",
                 "repo": "ts-import-plugin",
@@ -826,7 +826,7 @@
             "id": 87432483,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T11:11:26Z",
+            "last_commit": "2026-12-02T16:07:33Z",
             "open_issues": 32,
             "owner": "Quramy",
             "repo": "ts-graphql-plugin",
@@ -856,7 +856,7 @@
             "open_issues": 17,
             "owner": "segmentio",
             "repo": "ts-mysql-plugin",
-            "stars": 319,
+            "stars": 320,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:00.865Z"
@@ -958,7 +958,7 @@
             "open_issues": 290,
             "owner": "dsherret",
             "repo": "ts-morph",
-            "stars": 6237,
+            "stars": 6236,
             "topics": [
               "ast",
               "code-generation",
@@ -981,11 +981,11 @@
             "id": 1184090452,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-12-02T05:20:14Z",
+            "last_commit": "2026-12-03T09:21:57Z",
             "open_issues": 42,
             "owner": "fallow-rs",
             "repo": "fallow",
-            "stars": 5443,
+            "stars": 5453,
             "topics": [
               "architecture",
               "circular-dependencies",
@@ -1025,7 +1025,7 @@
             "open_issues": 193,
             "owner": "YousefED",
             "repo": "typescript-json-schema",
-            "stars": 3266,
+            "stars": 3265,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:00.865Z"
@@ -1072,7 +1072,7 @@
             "open_issues": 23,
             "owner": "cevek",
             "repo": "ttypescript",
-            "stars": 1533,
+            "stars": 1534,
             "topics": [
               "custom-transformer",
               "transformer-typescript",
@@ -1161,7 +1161,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T06:11:02.403Z",
+    "last_updated": "2026-12-03T10:42:57.857Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 A list of awesome TypeScript transformers, plugins, handbooks, etc",
